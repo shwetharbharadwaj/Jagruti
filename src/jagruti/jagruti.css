@@ -1,0 +1,71 @@
+:root { --jg-ink:#24382f; --jg-muted:#5f7067; --jg-green:#285a45; --jg-soft:#edf5f0; --jg-border:#dfe9e2; }
+.jagruti-site { color:var(--jg-ink); background:#fff; font-family:"DM Sans",sans-serif; min-height:100vh; }
+.jagruti-shell { width:min(1160px,calc(100% - 48px)); margin-inline:auto; }
+.jagruti-header { position:sticky; top:0; z-index:30; background:rgba(255,255,255,.97); border-bottom:1px solid var(--jg-border); backdrop-filter:blur(12px); }
+.jagruti-header-inner { min-height:82px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+.jagruti-brand { display:flex; align-items:center; gap:11px; flex-shrink:0; }
+.jagruti-brand-mark { width:40px; height:40px; display:grid; place-items:center; border-radius:10px; background:var(--jg-green); color:white; font:700 23px Georgia,serif; }
+.jagruti-brand strong { display:block; font:800 13px Manrope,sans-serif; letter-spacing:.1em; }
+.jagruti-brand small { display:block; margin-top:4px; color:#738178; font-size:10px; }
+.jagruti-nav { display:flex; align-items:center; gap:16px; }
+.jagruti-nav a { color:#53665d; font-size:11px; white-space:nowrap; }
+.jagruti-nav a:hover,.jagruti-nav a.active { color:var(--jg-green); }
+.jagruti-header-cta,.jagruti-button { display:inline-flex; justify-content:center; align-items:center; min-height:43px; padding:11px 17px; border:1px solid var(--jg-green); border-radius:5px; background:var(--jg-green); color:#fff; font-size:13px; font-weight:600; cursor:pointer; }
+.jagruti-header-cta { white-space:nowrap; font-size:11px; }
+.jagruti-button.secondary { color:var(--jg-green); background:transparent; }
+.jagruti-page-intro { padding:76px 0 72px; background:var(--jg-soft); }
+.jagruti-page-intro h1 { max-width:850px; margin:0 0 16px; color:var(--jg-ink); font:750 clamp(36px,5vw,54px)/1.12 Manrope,sans-serif; letter-spacing:-.04em; }
+.jagruti-page-intro p { max-width:800px; color:var(--jg-muted); font-size:15px; line-height:1.8; }
+.jagruti-eyebrow { margin:0 0 13px; color:#54836b!important; text-transform:uppercase; letter-spacing:.14em; font-size:11px!important; font-weight:700; }
+.jagruti-intro-subtitle { margin:0 0 22px; color:#426c55!important; font-size:17px!important; font-weight:600; }
+.jagruti-hero-line { margin:22px 0 8px; color:var(--jg-green)!important; font:700 19px Manrope,sans-serif; }
+.jagruti-lead { font-size:18px!important; font-weight:600; color:var(--jg-ink)!important; }
+.jagruti-philosophy-line { font-weight:600; color:var(--jg-green)!important; }
+.jagruti-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+.jagruti-section { padding:70px 0; }
+.jagruti-section.jagruti-soft { background:#f6f9f7; }
+.jagruti-section-heading { max-width:760px; margin-bottom:30px; }
+.jagruti-section h2 { margin:0 0 15px; color:var(--jg-ink); font:700 clamp(27px,3.3vw,38px)/1.2 Manrope,sans-serif; letter-spacing:-.03em; }
+.jagruti-section h3 { margin:0 0 12px; color:var(--jg-ink); font:700 18px/1.35 Manrope,sans-serif; }
+.jagruti-section p { color:var(--jg-muted); font-size:14px; line-height:1.8; }
+.jagruti-card-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:17px; }
+.jagruti-card { padding:24px; border:1px solid var(--jg-border); border-radius:7px; background:#fff; }
+.jagruti-card-index { display:block; margin-bottom:15px; color:#7da28d; font:700 23px Manrope,sans-serif; }
+.jagruti-card p { margin:0; }
+.jagruti-card ul { margin:12px 0 0; padding-left:19px; color:var(--jg-muted); font-size:13px; line-height:1.8; }
+.jagruti-card li+li { margin-top:4px; }
+.jagruti-pathway-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:0; margin:0; list-style:none; }
+.jagruti-pathway-list li { display:flex; align-items:center; gap:13px; padding:17px; border:1px solid var(--jg-border); border-radius:6px; color:var(--jg-ink); font-size:14px; }
+.jagruti-pathway-list span { color:#7da28d; font-weight:700; }
+.jagruti-check-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 28px; padding-left:20px; color:var(--jg-muted); line-height:1.8; }
+.jagruti-note { margin-top:24px; color:#6b7b72!important; font-size:12px!important; line-height:1.7!important; }
+.jagruti-qualifications { display:flex; flex-wrap:wrap; gap:8px 22px; }
+.jagruti-qualifications p { margin:0; }
+.jagruti-quote { max-width:850px; margin:0; padding:24px 28px; border-left:3px solid #8caf99; background:#f6f9f7; color:var(--jg-ink); font:500 19px/1.7 Manrope,sans-serif; }
+.jagruti-list-label { margin-top:18px!important; font-weight:700; color:var(--jg-ink)!important; }
+.services-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.transform-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.jagruti-process { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:22px 0; color:var(--jg-green); font:700 15px Manrope,sans-serif; }
+.jagruti-process span { color:#91a99a; }
+.journey-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.jagruti-faq-list { border-top:1px solid var(--jg-border); }
+.jagruti-faq { border-bottom:1px solid var(--jg-border); background:#fff; }
+.jagruti-faq button { width:100%; display:flex; justify-content:space-between; gap:20px; padding:21px 4px; border:0; background:transparent; color:var(--jg-ink); text-align:left; font:650 15px Manrope,sans-serif; cursor:pointer; }
+.jagruti-faq button span:last-child { color:var(--jg-green); font-size:21px; }
+.jagruti-faq p { max-width:900px; margin:0; padding:0 4px 22px; }
+.jagruti-contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:45px; }
+.jagruti-contact-grid h2 { font-size:25px; }
+.jagruti-form { max-width:760px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.jagruti-form label { display:flex; flex-direction:column; gap:8px; color:var(--jg-ink); font-size:13px; font-weight:600; }
+.jagruti-form input,.jagruti-form textarea { width:100%; padding:12px; border:1px solid #cfdcd3; border-radius:5px; background:#fff; color:var(--jg-ink); font:400 14px "DM Sans",sans-serif; }
+.jagruti-form label:nth-child(5),.jagruti-form .jagruti-note,.jagruti-form button { grid-column:1/-1; }
+.jagruti-subheading { margin-top:35px!important; }
+.jagruti-footer { padding:48px 0 20px; background:#203d31; color:#d7e3dc; }
+.jagruti-footer-grid { display:grid; grid-template-columns:1fr 1fr; gap:45px; padding-bottom:30px; }
+.jagruti-footer-brand { color:#fff; font:800 15px Manrope,sans-serif; letter-spacing:.1em; }
+.jagruti-footer p,.jagruti-footer strong { color:#c1d1c8; font-size:13px; line-height:1.7; }
+.jagruti-footer-links { display:grid; grid-template-columns:repeat(3,1fr); gap:13px 16px; align-content:start; font-size:12px; }
+.jagruti-footer-links a:hover { color:#fff; }
+.jagruti-footer-legal { display:flex; flex-wrap:wrap; gap:12px 22px; padding-top:18px; border-top:1px solid #40594d; color:#aebfb5; font-size:11px; }
+@media(max-width:1120px) { .jagruti-header-inner { flex-wrap:wrap; padding:14px 0; } .jagruti-nav { order:3; width:100%; overflow-x:auto; padding:6px 0 2px; } .jagruti-header-cta { margin-left:auto; } }
+@media(max-width:700px) { .jagruti-shell { width:min(100% - 34px,560px); } .jagruti-page-intro { padding:55px 0; } .jagruti-section { padding:52px 0; } .jagruti-card-grid,.services-grid,.transform-grid,.journey-grid,.jagruti-pathway-list,.jagruti-contact-grid,.jagruti-footer-grid { grid-template-columns:1fr; } .jagruti-check-list { grid-template-columns:1fr; } .jagruti-form { grid-template-columns:1fr; } .jagruti-form label:nth-child(5),.jagruti-form .jagruti-note,.jagruti-form button { grid-column:auto; } .jagruti-footer-links { grid-template-columns:repeat(2,1fr); } .jagruti-header-cta { display:none; } .jagruti-brand small { max-width:230px; } }

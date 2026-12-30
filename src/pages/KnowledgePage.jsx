@@ -1,0 +1,7 @@
+export default function KnowledgePage() {
+  return (
+    <>
+<section className="section" id="knowledge"><div className="shell"><div className="section-head"><p className="eyebrow">Knowledge Centre</p><h2>Knowledge for better health.</h2><p>Health awareness begins with access to understandable and meaningful information. The JAGFORM Health Knowledge Centre is intended to support learning and awareness through educational resources, articles and information related to health and healthcare transformation.</p></div><div className="grid"><article className="card"><h3>Prevention and health awareness</h3></article><article className="card"><h3>Understanding health risks</h3></article><article className="card"><h3>Diabetes and metabolic health</h3></article><article className="card"><h3>Obesity and weight management</h3></article><article className="card"><h3>Patient education and engagement</h3></article><article className="card"><h3>Healthcare innovation and technology</h3></article><article className="card"><h3>Health literacy and responsible decision-making</h3></article></div><p className="small-note" style={{"marginTop": 22}}>Our educational content is intended to be informative and understandable. It should not replace an individual consultation, diagnosis or treatment recommendation from a qualified healthcare professional.</p><p className="tagline">Learn. Understand. Participate in Your Health.</p></div></section>
+    </>
+  );
+}
